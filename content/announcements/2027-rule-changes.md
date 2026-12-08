@@ -1,5 +1,5 @@
 +++
-title = "Two rule changes for the 2027 competitions"
+title = "2027 MATHCOUNTS rule changes"
 date = 2026-12-07
 +++
 
