@@ -20,6 +20,8 @@ A student who leaves the testing room for **any reason** while a round is in pro
 
 We recommend that students practice Target and Team Round problems without a calculator, and that they plan to use the restroom before each round begins.
 
+For the full details, see the national office's [rule changes page](https://mathcounts.org/about/rule-changes-competition-series) and the [Official Rules & Procedures](https://mathcounts.org/programs/official-rules-procedures).
+
 The national office is also notifying coaches and parents of non-school competitors directly. We will post the schedule and other logistics for the day on the logistics pages once they are set.
 
 Please [let us know](@/_index.md) if you have any questions!
